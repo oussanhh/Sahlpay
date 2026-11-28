@@ -1,0 +1,11 @@
+FROM jupyter/pyspark-notebook:latest
+
+USER root
+
+RUN /opt/conda/bin/python -m pip install --no-cache-dir pyspark==3.5.7
+
+ENV SPARK_HOME=/opt/conda/lib/python3.11/site-packages/pyspark
+ENV PATH="${SPARK_HOME}/bin:${PATH}"
+ENV PYTHONPATH=""
+
+USER ${NB_UID}

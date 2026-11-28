@@ -1,0 +1,13 @@
+
+FROM spark:3.5.7
+
+USER root
+
+RUN apt-get update \
+    && apt-get install -y python3.11 python3.11-distutils \
+    && ln -sf /usr/bin/python3.11 /usr/bin/python3 \
+    && ln -sf /usr/bin/python3.11 /usr/bin/python \
+    && rm -rf /var/lib/apt/lists/*
+
+ENV PYSPARK_PYTHON=python3
+ENV PYSPARK_DRIVER_PYTHON=python3

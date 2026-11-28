@@ -1,0 +1,722 @@
+[
+  {
+    "merchant_id": "M-0001",
+    "merchant_name": "Commerce SahlPay 001",
+    "category": "Loisirs",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0002",
+    "merchant_name": "Commerce SahlPay 002",
+    "category": "Alimentation",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0003",
+    "merchant_name": "Commerce SahlPay 003",
+    "category": "Restauration",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0004",
+    "merchant_name": "Commerce SahlPay 004",
+    "category": "Restauration",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0005",
+    "merchant_name": "Commerce SahlPay 005",
+    "category": "Loisirs",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0006",
+    "merchant_name": "Commerce SahlPay 006",
+    "category": "Alimentation",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0007",
+    "merchant_name": "Commerce SahlPay 007",
+    "category": "Commerce",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0008",
+    "merchant_name": "Commerce SahlPay 008",
+    "category": "Alimentation",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0009",
+    "merchant_name": "Commerce SahlPay 009",
+    "category": "Restauration",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0010",
+    "merchant_name": "Commerce SahlPay 010",
+    "category": "Sante",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0011",
+    "merchant_name": "Commerce SahlPay 011",
+    "category": "Alimentation",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0012",
+    "merchant_name": "Commerce SahlPay 012",
+    "category": "Restauration",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0013",
+    "merchant_name": "Commerce SahlPay 013",
+    "category": "Commerce",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0014",
+    "merchant_name": "Commerce SahlPay 014",
+    "category": "Commerce",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0015",
+    "merchant_name": "Commerce SahlPay 015",
+    "category": "Transport",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0016",
+    "merchant_name": "Commerce SahlPay 016",
+    "category": "Services",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0017",
+    "merchant_name": "Commerce SahlPay 017",
+    "category": "Loisirs",
+    "city": "Agadir"
+  },
+  {
+    "merchant_id": "M-0018",
+    "merchant_name": "Commerce SahlPay 018",
+    "category": "Transport",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0019",
+    "merchant_name": "Commerce SahlPay 019",
+    "category": "Restauration",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0020",
+    "merchant_name": "Commerce SahlPay 020",
+    "category": "Services",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0021",
+    "merchant_name": "Commerce SahlPay 021",
+    "category": "Alimentation",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0022",
+    "merchant_name": "Commerce SahlPay 022",
+    "category": "Commerce",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0023",
+    "merchant_name": "Commerce SahlPay 023",
+    "category": "Transport",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0024",
+    "merchant_name": "Commerce SahlPay 024",
+    "category": "Sante",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0025",
+    "merchant_name": "Commerce SahlPay 025",
+    "category": "Services",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0026",
+    "merchant_name": "Commerce SahlPay 026",
+    "category": "Loisirs",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0027",
+    "merchant_name": "Commerce SahlPay 027",
+    "category": "Sante",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0028",
+    "merchant_name": "Commerce SahlPay 028",
+    "category": "Commerce",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0029",
+    "merchant_name": "Commerce SahlPay 029",
+    "category": "Sante",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0030",
+    "merchant_name": "Commerce SahlPay 030",
+    "category": "Services",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0031",
+    "merchant_name": "Commerce SahlPay 031",
+    "category": "Services",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0032",
+    "merchant_name": "Commerce SahlPay 032",
+    "category": "Sante",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0033",
+    "merchant_name": "Commerce SahlPay 033",
+    "category": "Loisirs",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0034",
+    "merchant_name": "Commerce SahlPay 034",
+    "category": "Alimentation",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0035",
+    "merchant_name": "Commerce SahlPay 035",
+    "category": "Services",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0036",
+    "merchant_name": "Commerce SahlPay 036",
+    "category": "Alimentation",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0037",
+    "merchant_name": "Commerce SahlPay 037",
+    "category": "Services",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0038",
+    "merchant_name": "Commerce SahlPay 038",
+    "category": "Commerce",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0039",
+    "merchant_name": "Commerce SahlPay 039",
+    "category": "Commerce",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0040",
+    "merchant_name": "Commerce SahlPay 040",
+    "category": "Restauration",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0041",
+    "merchant_name": "Commerce SahlPay 041",
+    "category": "Transport",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0042",
+    "merchant_name": "Commerce SahlPay 042",
+    "category": "Loisirs",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0043",
+    "merchant_name": "Commerce SahlPay 043",
+    "category": "Loisirs",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0044",
+    "merchant_name": "Commerce SahlPay 044",
+    "category": "Sante",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0045",
+    "merchant_name": "Commerce SahlPay 045",
+    "category": "Sante",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0046",
+    "merchant_name": "Commerce SahlPay 046",
+    "category": "Restauration",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0047",
+    "merchant_name": "Commerce SahlPay 047",
+    "category": "Commerce",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0048",
+    "merchant_name": "Commerce SahlPay 048",
+    "category": "Loisirs",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0049",
+    "merchant_name": "Commerce SahlPay 049",
+    "category": "Restauration",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0050",
+    "merchant_name": "Commerce SahlPay 050",
+    "category": "Services",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0051",
+    "merchant_name": "Commerce SahlPay 051",
+    "category": "Restauration",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0052",
+    "merchant_name": "Commerce SahlPay 052",
+    "category": "Services",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0053",
+    "merchant_name": "Commerce SahlPay 053",
+    "category": "Commerce",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0054",
+    "merchant_name": "Commerce SahlPay 054",
+    "category": "Alimentation",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0055",
+    "merchant_name": "Commerce SahlPay 055",
+    "category": "Sante",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0056",
+    "merchant_name": "Commerce SahlPay 056",
+    "category": "Restauration",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0057",
+    "merchant_name": "Commerce SahlPay 057",
+    "category": "Commerce",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0058",
+    "merchant_name": "Commerce SahlPay 058",
+    "category": "Restauration",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0059",
+    "merchant_name": "Commerce SahlPay 059",
+    "category": "Restauration",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0060",
+    "merchant_name": "Commerce SahlPay 060",
+    "category": "Loisirs",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0061",
+    "merchant_name": "Commerce SahlPay 061",
+    "category": "Sante",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0062",
+    "merchant_name": "Commerce SahlPay 062",
+    "category": "Loisirs",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0063",
+    "merchant_name": "Commerce SahlPay 063",
+    "category": "Commerce",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0064",
+    "merchant_name": "Commerce SahlPay 064",
+    "category": "Commerce",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0065",
+    "merchant_name": "Commerce SahlPay 065",
+    "category": "Restauration",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0066",
+    "merchant_name": "Commerce SahlPay 066",
+    "category": "Sante",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0067",
+    "merchant_name": "Commerce SahlPay 067",
+    "category": "Alimentation",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0068",
+    "merchant_name": "Commerce SahlPay 068",
+    "category": "Services",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0069",
+    "merchant_name": "Commerce SahlPay 069",
+    "category": "Restauration",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0070",
+    "merchant_name": "Commerce SahlPay 070",
+    "category": "Services",
+    "city": "Agadir"
+  },
+  {
+    "merchant_id": "M-0071",
+    "merchant_name": "Commerce SahlPay 071",
+    "category": "Sante",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0072",
+    "merchant_name": "Commerce SahlPay 072",
+    "category": "Commerce",
+    "city": "Agadir"
+  },
+  {
+    "merchant_id": "M-0073",
+    "merchant_name": "Commerce SahlPay 073",
+    "category": "Sante",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0074",
+    "merchant_name": "Commerce SahlPay 074",
+    "category": "Sante",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0075",
+    "merchant_name": "Commerce SahlPay 075",
+    "category": "Sante",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0076",
+    "merchant_name": "Commerce SahlPay 076",
+    "category": "Loisirs",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0077",
+    "merchant_name": "Commerce SahlPay 077",
+    "category": "Loisirs",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0078",
+    "merchant_name": "Commerce SahlPay 078",
+    "category": "Services",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0079",
+    "merchant_name": "Commerce SahlPay 079",
+    "category": "Services",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0080",
+    "merchant_name": "Commerce SahlPay 080",
+    "category": "Alimentation",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0081",
+    "merchant_name": "Commerce SahlPay 081",
+    "category": "Commerce",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0082",
+    "merchant_name": "Commerce SahlPay 082",
+    "category": "Commerce",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0083",
+    "merchant_name": "Commerce SahlPay 083",
+    "category": "Loisirs",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0084",
+    "merchant_name": "Commerce SahlPay 084",
+    "category": "Sante",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0085",
+    "merchant_name": "Commerce SahlPay 085",
+    "category": "Sante",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0086",
+    "merchant_name": "Commerce SahlPay 086",
+    "category": "Services",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0087",
+    "merchant_name": "Commerce SahlPay 087",
+    "category": "Services",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0088",
+    "merchant_name": "Commerce SahlPay 088",
+    "category": "Sante",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0089",
+    "merchant_name": "Commerce SahlPay 089",
+    "category": "Restauration",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0090",
+    "merchant_name": "Commerce SahlPay 090",
+    "category": "Services",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0091",
+    "merchant_name": "Commerce SahlPay 091",
+    "category": "Sante",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0092",
+    "merchant_name": "Commerce SahlPay 092",
+    "category": "Alimentation",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0093",
+    "merchant_name": "Commerce SahlPay 093",
+    "category": "Transport",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0094",
+    "merchant_name": "Commerce SahlPay 094",
+    "category": "Alimentation",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0095",
+    "merchant_name": "Commerce SahlPay 095",
+    "category": "Transport",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0096",
+    "merchant_name": "Commerce SahlPay 096",
+    "category": "Restauration",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0097",
+    "merchant_name": "Commerce SahlPay 097",
+    "category": "Restauration",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0098",
+    "merchant_name": "Commerce SahlPay 098",
+    "category": "Alimentation",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0099",
+    "merchant_name": "Commerce SahlPay 099",
+    "category": "Loisirs",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0100",
+    "merchant_name": "Commerce SahlPay 100",
+    "category": "Services",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0101",
+    "merchant_name": "Commerce SahlPay 101",
+    "category": "Services",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0102",
+    "merchant_name": "Commerce SahlPay 102",
+    "category": "Services",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0103",
+    "merchant_name": "Commerce SahlPay 103",
+    "category": "Restauration",
+    "city": "Meknes"
+  },
+  {
+    "merchant_id": "M-0104",
+    "merchant_name": "Commerce SahlPay 104",
+    "category": "Sante",
+    "city": "Sale"
+  },
+  {
+    "merchant_id": "M-0105",
+    "merchant_name": "Commerce SahlPay 105",
+    "category": "Transport",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0106",
+    "merchant_name": "Commerce SahlPay 106",
+    "category": "Services",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0107",
+    "merchant_name": "Commerce SahlPay 107",
+    "category": "Commerce",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0108",
+    "merchant_name": "Commerce SahlPay 108",
+    "category": "Sante",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0109",
+    "merchant_name": "Commerce SahlPay 109",
+    "category": "Loisirs",
+    "city": "Fes"
+  },
+  {
+    "merchant_id": "M-0110",
+    "merchant_name": "Commerce SahlPay 110",
+    "category": "Commerce",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0111",
+    "merchant_name": "Commerce SahlPay 111",
+    "category": "Commerce",
+    "city": "Oujda"
+  },
+  {
+    "merchant_id": "M-0112",
+    "merchant_name": "Commerce SahlPay 112",
+    "category": "Commerce",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0113",
+    "merchant_name": "Commerce SahlPay 113",
+    "category": "Restauration",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0114",
+    "merchant_name": "Commerce SahlPay 114",
+    "category": "Alimentation",
+    "city": "Tangier"
+  },
+  {
+    "merchant_id": "M-0115",
+    "merchant_name": "Commerce SahlPay 115",
+    "category": "Alimentation",
+    "city": "Kenitra"
+  },
+  {
+    "merchant_id": "M-0116",
+    "merchant_name": "Commerce SahlPay 116",
+    "category": "Sante",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0117",
+    "merchant_name": "Commerce SahlPay 117",
+    "category": "Sante",
+    "city": "Marrakech"
+  },
+  {
+    "merchant_id": "M-0118",
+    "merchant_name": "Commerce SahlPay 118",
+    "category": "Alimentation",
+    "city": "Rabat"
+  },
+  {
+    "merchant_id": "M-0119",
+    "merchant_name": "Commerce SahlPay 119",
+    "category": "Loisirs",
+    "city": "Casablanca"
+  },
+  {
+    "merchant_id": "M-0120",
+    "merchant_name": "Commerce SahlPay 120",
+    "category": "Restauration",
+    "city": "Rabat"
+  }
+]
