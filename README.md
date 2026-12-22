@@ -157,7 +157,7 @@ producer_recovery.py     générateur d'historique seul (sans Kafka)
 pipeline/                scripts Spark lancés par demo.py (Parties 1 à 6)
 notebooks/               notebooks d'origine avec leurs sorties
 data/                    merchants.json (120 commerçants), extrait d'historique
-docs/                    rapport final (PDF, Word), présentation, guide des technologies, preuves de vérification
+docs/                    rapport final détaillé et rapport de synthèse (PDF, Word), présentation, guide, preuves
 screenshots/             captures du Jalon 1
 ```
 

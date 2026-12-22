@@ -49,7 +49,8 @@ La plateforme est **toujours démarrée** sur ce PC. Pour l'arrêter : `docker c
 
 ## 6. Fichiers livrés
 
-- `Rapport_Final_SahlPay.pdf` / `.docx` : 9 pages, page de garde comprise, avec la section 9 sur la ré-exécution
+- `Rapport_Final_SahlPay.pdf` / `.docx` : rapport général détaillé (23 pages) couvrant les jalons 1 et 2, avec les captures des notebooks, du Jalon 1 et de la ré-exécution
+- `Rapport_Synthese_SahlPay.pdf` / `.docx` : version courte de 9 pages, conforme à la limite de 10 pages du cahier des charges
 - `Presentation_SahlPay.pptx` : 14 diapositives, environ 10 minutes, notes orateur sur chaque diapositive
 - `Guide_Technologies_SahlPay.pdf` / `.docx` : 8 pages (technologies, choix, glossaire, questions du jury)
 - `Preuves_verification/` : logs, captures et scripts de la ré-exécution
