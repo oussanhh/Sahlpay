@@ -1,0 +1,44 @@
+
+==============================================================================
+DEMARRAGE DES REQUETES (silver, 90 s)
+==============================================================================
+silver        id=e09c2743-f94f-453a-af4a-a956bbe390b2 runId=45d5ae22-d2db-46aa-90d8-f97925c6dcd3
+[silver      ] batch  19 | lignes  192 | watermark 2026-12-22T20:26:59.000Z | rejet watermark 6 | doublons ecartes 1 | start {"transactions": {"2": 1241, "1": 1284, "0": 1332}} -> end {"transactions": {"2": 1298, "1": 1357, "0": 1394}} | 8235 ms
+[silver      ] batch  20 | lignes 3429 | watermark 2026-12-22T20:27:09.000Z | rejet watermark 160 | doublons ecartes 77 | start {"transactions": {"2": 1298, "1": 1357, "0": 1394}} -> end {"transactions": {"2": 2409, "1": 2505, "0": 2564}} | 2027 ms
+[silver      ] batch  21 | lignes  189 | watermark 2026-12-22T20:30:08.000Z | rejet watermark 7 | doublons ecartes 4 | start {"transactions": {"2": 2409, "1": 2505, "0": 2564}} -> end {"transactions": {"2": 2472, "1": 2567, "0": 2628}} | 1326 ms
+[silver      ] batch  22 | lignes  196 | watermark 2026-12-22T20:30:18.000Z | rejet watermark 13 | doublons ecartes 4 | start {"transactions": {"2": 2472, "1": 2567, "0": 2628}} -> end {"transactions": {"2": 2527, "1": 2645, "0": 2691}} | 1372 ms
+[silver      ] batch  23 | lignes  195 | watermark 2026-12-22T20:30:27.000Z | rejet watermark 7 | doublons ecartes 4 | start {"transactions": {"2": 2527, "1": 2645, "0": 2691}} -> end {"transactions": {"2": 2595, "1": 2713, "0": 2750}} | 1320 ms
+[silver      ] batch  24 | lignes  195 | watermark 2026-12-22T20:30:39.000Z | rejet watermark 9 | doublons ecartes 5 | start {"transactions": {"2": 2595, "1": 2713, "0": 2750}} -> end {"transactions": {"2": 2664, "1": 2781, "0": 2808}} | 1174 ms
+[silver      ] batch  25 | lignes  198 | watermark 2026-12-22T20:30:49.000Z | rejet watermark 11 | doublons ecartes 7 | start {"transactions": {"2": 2664, "1": 2781, "0": 2808}} -> end {"transactions": {"2": 2712, "1": 2851, "0": 2888}} | 1268 ms
+[silver      ] batch  26 | lignes  194 | watermark 2026-12-22T20:30:59.000Z | rejet watermark 12 | doublons ecartes 2 | start {"transactions": {"2": 2712, "1": 2851, "0": 2888}} -> end {"transactions": {"2": 2783, "1": 2908, "0": 2954}} | 1288 ms
+[silver      ] batch  27 | lignes  193 | watermark 2026-12-22T20:31:07.000Z | rejet watermark 8 | doublons ecartes 3 | start {"transactions": {"2": 2783, "1": 2908, "0": 2954}} -> end {"transactions": {"2": 2847, "1": 2972, "0": 3019}} | 1225 ms
+
+==============================================================================
+ETAT AVANT ARRET
+==============================================================================
+silver        active=True exception=None statut=Processing new data
+
+==============================================================================
+SYNTHESE PAR REQUETE
+==============================================================================
+silver        batches 19..27 | lignes lues 4981 | rejet watermark 233 | doublons ecartes 107 | premier start {"transactions": {"2": 1241, "1": 1284, "0": 1332}} | dernier end {"transactions": {"2": 2847, "1": 2972, "0": 3019}}
+
+==============================================================================
+CONTROLE SILVER / KAFKA
+==============================================================================
+Lignes Silver : 8248
+Couples (tx_id, status) en double dans Silver : 0
+Lignes Silver sans montant : 0
++----------+-----+
+|    status|count|
++----------+-----+
+|AUTHORIZED|  886|
+| COMPLETED| 6150|
+| INITIATED|  442|
+|  REJECTED|  616|
+|  REVERSED|  154|
++----------+-----+
+
+Messages Kafka jusqu'aux offsets commites par Silver : 8838 {'transactions': {'2': 2847, '1': 2972, '0': 3019}}
+Couples (tx_id, status) distincts dans ces messages : 8634
+Couples Kafka absents de Silver : 386 | couples Silver absents de Kafka : 0

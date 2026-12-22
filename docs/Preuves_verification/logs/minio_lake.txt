@@ -1,0 +1,112 @@
+### mc du --depth 3 local/lake
+12MiB	1 object	lake/bronze/history
+16KiB	1 object	lake/bronze/reference
+1.7MiB	148 objects	lake/bronze/transactions_raw
+14MiB	150 objects	lake/bronze
+164KiB	201 objects	lake/checkpoints/graphframes
+806KiB	184 objects	lake/checkpoints/silver_transactions_clean
+29KiB	77 objects	lake/checkpoints/transactions_raw
+202KiB	126 objects	lake/checkpoints/window_session
+42KiB	122 objects	lake/checkpoints/window_sliding
+34KiB	122 objects	lake/checkpoints/window_tumbling
+1.2MiB	832 objects	lake/checkpoints
+1.6MiB	810 objects	lake/gold/graph_analysis
+84KiB	22 objects	lake/gold/kpi_city_10min
+1.7MiB	832 objects	lake/gold
+5.4MiB	1141 objects	lake/silver/transactions_clean
+3.3MiB	41 objects	lake/silver/transactions_history
+8.7MiB	1182 objects	lake/silver
+26MiB	2996 objects	lake
+
+### mc ls --recursive (extrait)
+1 bronze/history
+1 bronze/reference
+111 bronze/transactions_raw
+37 bronze/transactions_raw/_spark_metadata
+201 checkpoints/graphframes/51d1533d-e2e8-4352-b3fa-51287f78d6e0
+1 checkpoints/silver_transactions_clean
+28 checkpoints/silver_transactions_clean/commits
+29 checkpoints/silver_transactions_clean/offsets
+1 checkpoints/silver_transactions_clean/sources
+125 checkpoints/silver_transactions_clean/state
+1 checkpoints/transactions_raw
+37 checkpoints/transactions_raw/commits
+38 checkpoints/transactions_raw/offsets
+1 checkpoints/transactions_raw/sources
+1 checkpoints/window_session
+19 checkpoints/window_session/commits
+20 checkpoints/window_session/offsets
+1 checkpoints/window_session/sources
+85 checkpoints/window_session/state
+1 checkpoints/window_sliding
+19 checkpoints/window_sliding/commits
+20 checkpoints/window_sliding/offsets
+1 checkpoints/window_sliding/sources
+81 checkpoints/window_sliding/state
+1 checkpoints/window_tumbling
+19 checkpoints/window_tumbling/commits
+20 checkpoints/window_tumbling/offsets
+1 checkpoints/window_tumbling/sources
+81 checkpoints/window_tumbling/state
+4 gold/graph_analysis/anomalies_verif
+2 gold/graph_analysis/graphx_degrees
+603 gold/graph_analysis/graphx_input
+201 gold/graph_analysis/motifs_verif
+3 gold/kpi_city_10min/_delta_log
+2 gold/kpi_city_10min/city=Agadir
+2 gold/kpi_city_10min/city=Casablanca
+2 gold/kpi_city_10min/city=Fes
+2 gold/kpi_city_10min/city=Kenitra
+2 gold/kpi_city_10min/city=Marrakech
+2 gold/kpi_city_10min/city=Meknes
+2 gold/kpi_city_10min/city=Oujda
+2 gold/kpi_city_10min/city=Rabat
+2 gold/kpi_city_10min/city=Sale
+2 gold/kpi_city_10min/city=Tangier
+28 silver/transactions_clean/_spark_metadata
+112 silver/transactions_clean/city=Agadir
+111 silver/transactions_clean/city=Casablanca
+109 silver/transactions_clean/city=Fes
+115 silver/transactions_clean/city=Kenitra
+111 silver/transactions_clean/city=Marrakech
+114 silver/transactions_clean/city=Meknes
+114 silver/transactions_clean/city=Oujda
+112 silver/transactions_clean/city=Rabat
+106 silver/transactions_clean/city=Sale
+109 silver/transactions_clean/city=Tangier
+1 silver/transactions_history
+4 silver/transactions_history/city=Agadir
+4 silver/transactions_history/city=Casablanca
+4 silver/transactions_history/city=Fes
+4 silver/transactions_history/city=Kenitra
+4 silver/transactions_history/city=Marrakech
+4 silver/transactions_history/city=Meknes
+4 silver/transactions_history/city=Oujda
+4 silver/transactions_history/city=Rabat
+4 silver/transactions_history/city=Sale
+4 silver/transactions_history/city=Tangier
+
+### gold/kpi_city_10min
+[2026-12-22 20:38:07 UTC]  13KiB STANDARD _delta_log/00000000000000000000.json
+[2026-12-22 20:42:46 UTC]  14KiB STANDARD _delta_log/00000000000000000001.json
+[2026-12-22 20:38:06 UTC]     0B STANDARD _delta_log/_commits/
+[2026-12-22 20:42:44 UTC] 2.9KiB STANDARD city=Agadir/part-00000-3a81064f-108a-464a-8de9-4a68674e4119.c000.snappy.parquet
+[2026-12-22 20:38:05 UTC] 2.9KiB STANDARD city=Agadir/part-00000-735aa435-165e-4b6a-b368-5bff91b27ea2.c000.snappy.parquet
+[2026-12-22 20:42:44 UTC] 2.9KiB STANDARD city=Casablanca/part-00000-589a7c31-ba4d-4e0d-ae0f-986b7d0168b4.c000.snappy.parquet
+[2026-12-22 20:38:05 UTC] 2.9KiB STANDARD city=Casablanca/part-00000-ae808f01-80d4-44fb-a2e5-225736111b32.c000.snappy.parquet
+[2026-12-22 20:42:44 UTC] 2.9KiB STANDARD city=Fes/part-00000-d5acee36-8712-461b-a428-17e3b3e9d56a.c000.snappy.parquet
+[2026-12-22 20:38:05 UTC] 2.8KiB STANDARD city=Fes/part-00000-eb700485-e09b-4609-b735-4df63f2dc56d.c000.snappy.parquet
+[2026-12-22 20:38:05 UTC] 2.9KiB STANDARD city=Kenitra/part-00000-b09efe9d-28ff-4196-b94e-49830f41924b.c000.snappy.parquet
+[2026-12-22 20:42:44 UTC] 2.9KiB STANDARD city=Kenitra/part-00000-d7508731-967a-4b5a-bac9-9956d75f5a17.c000.snappy.parquet
+[2026-12-22 20:38:05 UTC] 2.9KiB STANDARD city=Marrakech/part-00000-6179e0ea-e788-4809-ac03-864c1f629a92.c000.snappy.parquet
+[2026-12-22 20:42:44 UTC] 2.9KiB STANDARD city=Marrakech/part-00000-bcaaa406-c233-43dc-bfc5-16775277a5e2.c000.snappy.parquet
+[2026-12-22 20:38:05 UTC] 2.9KiB STANDARD city=Meknes/part-00000-407b8ff0-b942-411b-b69a-57221f1086d7.c000.snappy.parquet
+
+### _delta_log
+[2026-12-22 20:38:07 UTC]  13KiB STANDARD 00000000000000000000.json
+[2026-12-22 20:42:46 UTC]  14KiB STANDARD 00000000000000000001.json
+[2026-12-22 20:48:15 UTC]     0B _commits/
+### _spark_metadata silver (dernier)
+[2026-12-22 20:35:12 UTC]  10KiB STANDARD 7
+[2026-12-22 20:35:21 UTC]  10KiB STANDARD 8
+[2026-12-22 20:35:32 UTC]  97KiB STANDARD 9.compact

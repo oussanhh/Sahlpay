@@ -1,0 +1,14 @@
+C:\Users\ULTRAPC\Desktop\SahlPay\Sahlpay_git\producer.py:338: DeprecationWarning: key_serializer does not implement kafka.serializer.Serializer
+  produce_to_kafka(
+C:\Users\ULTRAPC\Desktop\SahlPay\Sahlpay_git\producer.py:338: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  produce_to_kafka(
+Kafka : localhost:9094
+[... 9226 lignes au total ...]
+[8999] ACK partition=1 offset=3113 tx_id=49c5974c-cd33-ad09-201e-947b633f0184 status=COMPLETED
+[9000] ACK partition=0 offset=3125 tx_id=3985a566-1119-dc0a-3a10-59ae2660e8f9 status=COMPLETED
+
+=== BILAN PRODUCTEUR ===
+Transactions originales : 9000
+Doublons supplementaires : 212
+Evenements tardifs approx. : 431
+Producteur Kafka ferme proprement.

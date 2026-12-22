@@ -1,0 +1,18 @@
+Spark context Web UI available at http://jupyter:4041
+Spark context available as 'sc' (master = spark://spark-master:7077, app id = app-20261222204550-0007).
+Spark session available as 'spark'.
+Scala 2.12.18 | Java 17.0.8.1 | Spark 3.5.7
+=== GRAPHX : GRAPHE COMPLET ===
+Sommets : 15382 | Aretes : 14395
+Degre entrant max : 86 | Degre sortant max : 8
+=== SOUS-GRAPHE P2P (wallets) ===
+Wallets : 8726 | Transferts : 2064
+Degre entrant max : 19 | Degre sortant max : 3
+Composantes connexes : 6662 | taille max : 25
+=== TOP 5 PAGERANK ===
+(W-COLLECTOR-001,12.819215407390276)
+(W-009963,3.6507797923959364)
+(W-005453,3.4392005089729905)
+(W-007676,3.349279313518238)
+(W-019757,3.2434896718067647)
+=== EXPORT DEGRES GRAPHX : 8726 wallets ===

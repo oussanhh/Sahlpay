@@ -1,0 +1,63 @@
+
+==============================================================================
+COMPARAISON DES DEGRES GRAPHX / GRAPHFRAMES (sous-graphe P2P)
+==============================================================================
+Wallets compares : 8726 | wallets GraphX : 8726
+Differences : 0
+PageRank GraphFrames (top 5) :
++---------------+--------+
+|business_id    |pagerank|
++---------------+--------+
+|W-COLLECTOR-001|12.8192 |
+|W-009963       |3.6508  |
+|W-005453       |3.4392  |
+|W-007676       |3.3493  |
+|W-019757       |3.2435  |
++---------------+--------+
+only showing top 5 rows
+
+
+==============================================================================
+ANOMALIES CALCULEES (et non saisies a la main)
+==============================================================================
+Composantes connexes P2P : 6662 | taille max : 25
++-----------------+--------------+-----------------+---------+
+|entity_id        |observed_value|anomaly_type     |threshold|
++-----------------+--------------+-----------------+---------+
+|W-COLLECTOR-001  |19            |COLLECTOR_ACCOUNT|3        |
+|W-009963         |4             |COLLECTOR_ACCOUNT|3        |
+|W-009664         |3             |COLLECTOR_ACCOUNT|3        |
+|W-021042         |3             |COLLECTOR_ACCOUNT|3        |
+|P2P_MAX_COMPONENT|25            |LARGE_COMPONENT  |5        |
+|DEV-SHARED-001   |86            |SHARED_DEVICE    |3        |
+|DEV-SHARED-002   |61            |SHARED_DEVICE    |3        |
+|DEV-014445       |5             |SHARED_DEVICE    |3        |
+|DEV-003680       |5             |SHARED_DEVICE    |3        |
+|DEV-016457       |5             |SHARED_DEVICE    |3        |
+|DEV-005954       |4             |SHARED_DEVICE    |3        |
+|DEV-011940       |4             |SHARED_DEVICE    |3        |
+|DEV-005349       |4             |SHARED_DEVICE    |3        |
+|DEV-000112       |4             |SHARED_DEVICE    |3        |
+|DEV-010476       |4             |SHARED_DEVICE    |3        |
+|DEV-011944       |4             |SHARED_DEVICE    |3        |
+|DEV-017404       |4             |SHARED_DEVICE    |3        |
+|DEV-016941       |4             |SHARED_DEVICE    |3        |
+|DEV-016237       |4             |SHARED_DEVICE    |3        |
+|DEV-009175       |4             |SHARED_DEVICE    |3        |
+|DEV-010184       |4             |SHARED_DEVICE    |3        |
+|DEV-003666       |4             |SHARED_DEVICE    |3        |
+|DEV-012719       |4             |SHARED_DEVICE    |3        |
+|DEV-013381       |4             |SHARED_DEVICE    |3        |
+|DEV-004245       |4             |SHARED_DEVICE    |3        |
+|DEV-006287       |4             |SHARED_DEVICE    |3        |
+|DEV-006950       |4             |SHARED_DEVICE    |3        |
+|DEV-012976       |4             |SHARED_DEVICE    |3        |
+|DEV-010898       |4             |SHARED_DEVICE    |3        |
+|DEV-013882       |3             |SHARED_DEVICE    |3        |
++-----------------+--------------+-----------------+---------+
+only showing top 30 rows
+
+Export : 182 lignes
+/tmp/verif/v4_graph.py:143: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  plt.tight_layout()
+Figure : noeuds 168 | aretes 166

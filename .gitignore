@@ -34,3 +34,6 @@ checkpoints/
 
 # Sorties de demo.py
 runs/
+
+# Journaux de preuve versionnes volontairement
+!docs/Preuves_verification/logs/*.log

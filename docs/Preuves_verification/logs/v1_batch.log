@@ -1,0 +1,215 @@
+
+==============================================================================
+PARTIE 1 - CLUSTER
+==============================================================================
+Spark : 3.5.7
+Hadoop : 3.3.4
+Python driver : 3.11.6
+Master : spark://spark-master:7077
+Application : SahlPay-Verif-Batch app-20261222203240-0000
+defaultParallelism : 2
+Blocs memoire (driver + executors) : 1
+Python executors : ['3.11.0rc1']
+Hotes executors : ['9e4f9d28ebd2', 'cbf6e46e2e3d']
+
+==============================================================================
+PARTIE 2 - RDD
+==============================================================================
+Partitions du RDD : 2
+Lignes : 50000
+tx_id distincts : 49008
+COMPLETED : 37482
+COMPLETED distinctes (tx_id) : 36741
+
+Ville | total COMPLETED (MAD) | moyenne | nb
+Rabat         490,240.13    91.02   5386
+Marrakech     434,747.88    90.55   4801
+Fes           434,702.40    88.52   4911
+Tangier       343,710.44    88.00   3906
+Kenitra       325,063.55    94.66   3434
+Oujda         319,879.31    88.81   3602
+Casablanca    302,140.84    91.17   3314
+Meknes        276,787.08    88.18   3139
+Sale          272,919.70    88.12   3097
+Agadir        162,982.18    86.14   1892
+
+Top 5 commercants par MONTANT : [('M-0097', 24270.27), ('M-0012', 23639.19), ('M-0046', 23218.83), ('M-0020', 23032.03), ('M-0038', 22112.99)]
+Top 5 commercants par NOMBRE de paiements valides (cahier) : [('M-0081', 243), ('M-0112', 243), ('M-0097', 236), ('M-0012', 235), ('M-0066', 229)]
+
+Lineage (toDebugString) :
+(2) PythonRDD[23] at collect at /tmp/verif/v1_batch.py:43 []
+ |  MapPartitionsRDD[22] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[21] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[20] at reduceByKey at /tmp/verif/v1_batch.py:40 []
+    |  PythonRDD[19] at reduceByKey at /tmp/verif/v1_batch.py:40 []
+    |  PythonRDD[12] at RDD at PythonRDD.scala:53 []
+    |      CachedPartitions: 2; MemorySize: 3.2 MiB; DiskSize: 0.0 B
+    |  s3a://lake/bronze/history/transactions_history.jsonl MapPartitionsRDD[5] at textFile at NativeMethodAccessorImpl.java:0 []
+    |  s3a://lake/bronze/history/transactions_history.jsonl HadoopRDD[4] at textFile at NativeMethodAccessorImpl.java:0 []
+
+==============================================================================
+PARTIE 3 - DATAFRAMES ET SPARK SQL
+==============================================================================
+COMPLETED (DataFrame) : 37482
+RDD = DataFrame = SQL : True
+Commercants : 120
++--------+----------------+----+--------+
+|category|transaction_city|  nb|   total|
++--------+----------------+----+--------+
+|   Sante|       Marrakech|1249|106871.1|
++--------+----------------+----+--------+
+
++------------+----------------+----+--------+
+|    category|transaction_city|  nb|   total|
++------------+----------------+----+--------+
+|       Sante|       Marrakech|1249|106871.1|
+|Alimentation|           Rabat|1015|99097.85|
+|Restauration|       Marrakech|1023|93459.54|
+|     Loisirs|           Rabat| 834|77403.05|
+|    Services|         Tangier| 815|70733.27|
++------------+----------------+----+--------+
+only showing top 5 rows
+
+Plan physique de la jointure :
+== Physical Plan ==
+AdaptiveSparkPlan (12)
++- HashAggregate (11)
+   +- Exchange (10)
+      +- HashAggregate (9)
+         +- Project (8)
+            +- BroadcastHashJoin Inner BuildRight (7)
+               :- Project (3)
+               :  +- Filter (2)
+               :     +- Scan json  (1)
+               +- BroadcastExchange (6)
+                  +- Filter (5)
+                     +- Scan json  (4)
+
+
+(1) Scan json 
+Output [3]: [type#1, payee_id#3, status#7]
+Batched: false
+Location: InMemoryFileIndex [s3a://lake/bronze/history/transactions_history.jsonl]
+PushedFilters: [IsNotNull(status), IsNotNull(type), EqualTo(status,COMPLETED), EqualTo(type,P2M), IsNotNull(payee_id)]
+ReadSchema: struct<type:string,payee_id:string,status:string>
+
+(2) Filter
+Input [3]: [type#1, payee_id#3, status#7]
+Condition : ((((isnotnull(status#7) AND isnotnull(type#1)) AND (status#7 = COMPLETED)) AND (type#1 = P2M)) AND isnotnull(payee_id#3))
+
+(3) Project
+Output [1]: [payee_id#3]
+Input [3]: [type#1, payee_id#3, status#7]
+
+(4) Scan json 
+Output [2]: [category#84, merchant_id#86]
+Batched: false
+Location: InMemoryFileIndex [s3a://lake/bronze/reference/merchants.json]
+PushedFilters: [IsNotNull(merchant_id)]
+ReadSchema: struct<category:string,merchant_id:string>
+
+(5) Filter
+Input [2]: [category#84, merchant_id#86]
+Condition : isnotnull(merchant_id#86)
+
+(6) BroadcastExchange
+Input [2]: [category#84, merchant_id#86]
+Arguments: HashedRelationBroadcastMode(List(input[1, string, false]),false), [plan_id=586]
+
+(7) BroadcastHashJoin
+Left keys [1]: [payee_id#3]
+Right keys [1]: [merchant_id#86]
+Join type: Inner
+Join condition: None
+
+(8) Project
+Output [1]: [category#84]
+Input [3]: [payee_id#3, category#84, merchant_id#86]
+
+(9) HashAggregate
+Input [1]: [category#84]
+Keys [1]: [category#84]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#250L]
+Results [2]: [category#84, count#251L]
+
+(10) Exchange
+Input [2]: [category#84, count#251L]
+Arguments: hashpartitioning(category#84, 200), ENSURE_REQUIREMENTS, [plan_id=591]
+
+(11) HashAggregate
+Input [2]: [category#84, count#251L]
+Keys [1]: [category#84]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#246L]
+Results [2]: [category#84, count(1)#246L AS count#247L]
+
+(12) AdaptiveSparkPlan
+Output [2]: [category#84, count#247L]
+Arguments: isFinalPlan=false
+
+
+Differences UDF / when : 0
++----------------+-----+
+|amount_band_when|count|
++----------------+-----+
+|           eleve|    2|
+|           micro|23266|
+|        standard|26732|
++----------------+-----+
+
+Parquet relu : 50000 lignes, 12 colonnes
+== Physical Plan ==
+AdaptiveSparkPlan (6)
++- HashAggregate (5)
+   +- Exchange (4)
+      +- HashAggregate (3)
+         +- Project (2)
+            +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [2]: [status#355, city#360]
+Batched: true
+Location: InMemoryFileIndex [s3a://lake/silver/transactions_history]
+PartitionFilters: [isnotnull(city#360), (city#360 = Rabat)]
+ReadSchema: struct<status:string>
+
+(2) Project
+Output [1]: [status#355]
+Input [2]: [status#355, city#360]
+
+(3) HashAggregate
+Input [1]: [status#355]
+Keys [1]: [status#355]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#407L]
+Results [2]: [status#355, count#408L]
+
+(4) Exchange
+Input [2]: [status#355, count#408L]
+Arguments: hashpartitioning(status#355, 200), ENSURE_REQUIREMENTS, [plan_id=792]
+
+(5) HashAggregate
+Input [2]: [status#355, count#408L]
+Keys [1]: [status#355]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#403L]
+Results [2]: [status#355, count(1)#403L AS count#404L]
+
+(6) AdaptiveSparkPlan
+Output [2]: [status#355, count#404L]
+Arguments: isFinalPlan=false
+
+
+
+==============================================================================
+TEMPS D'EXECUTION (indicatifs, 3 mesures apres echauffement)
+==============================================================================
+RDD textFile+json.loads+reduceByKey        min 0.33 s   moyenne 0.33 s
+DataFrame JSON groupBy                     min 0.03 s   moyenne 0.04 s
+Spark SQL JSON GROUP BY                    min 0.04 s   moyenne 0.05 s
+DataFrame Parquet groupBy                  min 0.35 s   moyenne 0.39 s
+UDF Python (count)                         min 0.35 s   moyenne 0.42 s
+when/otherwise (count)                     min 0.19 s   moyenne 0.22 s
+Duree totale du script : 27.0 s
