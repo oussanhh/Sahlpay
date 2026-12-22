@@ -94,8 +94,13 @@ services:
       - "4040:4040"
     environment:
       JUPYTER_TOKEN: ${JUPYTER_TOKEN:?Set JUPYTER_TOKEN in .env}
+      # Identifiants MinIO lus par les scripts du dossier pipeline/ (jamais ecrits dans le code)
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?Set MINIO_ROOT_USER in .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?Set MINIO_ROOT_PASSWORD in .env}
     volumes:
       - ./notebooks:/home/jovyan/work
+      # Depot complet en lecture seule : producer.py et pipeline/ utilises par demo.py
+      - ./:/home/jovyan/project:ro
     depends_on:
       - spark-master
 

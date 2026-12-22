@@ -1,0 +1,3 @@
+# Optionnel : uniquement pour lancer producer.py depuis la machine hote (Kafka via localhost:9094).
+# demo.py n'a besoin que de la bibliotheque standard Python.
+kafka-python==3.0.13

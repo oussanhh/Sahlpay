@@ -31,3 +31,6 @@ derby.log
 # Generated data
 data/generated/
 checkpoints/
+
+# Sorties de demo.py
+runs/
